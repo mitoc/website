@@ -25,7 +25,7 @@ Whitewater kayaking is highly technical, highly thrilling, and highly rewarding.
 
 ### Pool Sessions
 
-These typically take place in February, March, or April. Organizing roll sessions is a lot of work, so if you're interested, offering to help clean / transport / organize for the session can't hurt.
+These typically take place in February, March, or April. Organizing roll sessions is a lot of work, so if you're interested, offering to help clean / transport / organize for the session can't hurt. More details are available [here](/events/rolling-clinic).
 
 ### River Safety 101
 
