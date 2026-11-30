@@ -63,7 +63,7 @@ Gifts of every size count! [Donate online]({{ site.data.bunkhouse_settings.donat
 ## Bunkhouse team
 {: #leaders}
 
-Relaunched in Fall 2026, an eager committee of current MITOCers are spearheading fundraising and current project management! The fundraising committee includes graduate students, alumni, and affiliates who are MITOC trip leaders, board members, and lovers-of-Camelot.
+Relaunched in fall 2026, an eager committee of current MITOCers are spearheading fundraising and current project management! The fundraising committee includes graduate students, alumni, and affiliates who are MITOC trip leaders, board members, and lovers-of-Camelot.
 
 David Lawrence ‘14 (former MITOC president and Camelot manager) and Greg Wallace (MITOC’s alumni liaison), who helped lead Phase 1, remain involved.
 
