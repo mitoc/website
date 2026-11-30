@@ -1445,3 +1445,41 @@ details[open] summary::before {
     transform: none;
   }
 }
+
+/* Cost breakdown tables in the FAQ answers: item on the left, numbers right-aligned */
+.bunkhouse-container table.bunkhouse-cost-table {
+  width: calc(100% - 16px);
+  max-width: 640px;
+  margin: 4px 0 20px 16px;
+  border-collapse: collapse;
+  font-size: 1.7rem;
+  line-height: 1.45;
+}
+.bunkhouse-cost-table th,
+.bunkhouse-cost-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #e0dbd2;
+  vertical-align: top;
+}
+.bunkhouse-cost-table th:first-child,
+.bunkhouse-cost-table td:first-child {
+  padding-left: 0;
+}
+.bunkhouse-cost-table th:last-child,
+.bunkhouse-cost-table td:last-child {
+  padding-right: 0;
+}
+.bunkhouse-cost-table thead th {
+  border-bottom: 2px solid var(--bunkhouse-primary);
+  color: var(--bunkhouse-primary);
+}
+.bunkhouse-cost-table td:not(:first-child),
+.bunkhouse-cost-table th:not(:first-child) {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.bunkhouse-cost-table tfoot td {
+  border-top: 2px solid var(--bunkhouse-primary);
+  border-bottom: 0;
+  font-weight: bold;
+}

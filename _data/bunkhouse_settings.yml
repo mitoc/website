@@ -20,7 +20,7 @@ donations_as_of: November 2026
 donations_goal: 1300000
 # Where the thermometer splits into Phase 1 and Phase 2 (Phase 2 is the rest of
 # donations_goal). Must match facts.phase1_raised and facts.phase2_cost below.
-phase1_goal: 400000
+phase1_goal: 425000
 # Key project facts, written once and inserted everywhere they appear:
 #   pages and includes:  {{ site.data.bunkhouse_settings.facts.total_cost }}
 #   bunkhouse_faqs.yml:  %total_cost%  (Liquid doesn't run inside data files)
@@ -35,10 +35,10 @@ facts:
   distance_to_bunkhouse: "about 200 meters"
   walk_from_parking: "about 200 meters"
   parking_spaces: "20"
-  groundbreaking: "late Spring 2027"
-  completion: "Fall 2027"
-  phase1_raised: "about $400,000"
-  phase2_cost: "about $900,000"
+  groundbreaking: "late spring 2027"
+  completion: "fall 2027"
+  phase1_raised: "about $425,000"
+  phase2_cost: "just under $900,000"
   fund_number: "3892696"
   drive_time: "about 2.5 hours"
   nightly_fee: "about $10"
