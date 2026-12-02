@@ -11,6 +11,8 @@ There will be 6 roll clinics and 1 open rolling session, on Fridays from 6:30-8:
 ### Frequently Asked Questions
 **What does a roll class look like?** We teach rolling in three stages. First, we make sure you are comfortable in your kayak, underwater, and getting out of your kayak underwater. Then, we teach the hip movements for a roll. Lastly, we add in the paddle stroke and guide you through putting it all together!
 
+**What should I wear?** The pool can be surprisingly cold! We recommend wearing swim trunks or leggings and a swim shirt or athletic shirt. If you get cold easily, bring long sleeves as well. You'll be spending a lot of time in and out of the water.
+
 **How many classes should I sign up for?** If you are completely new to rolling, we recommend signing up for 3 classes. Rolling is about muscle memory, and it takes time to learn.
 
 **What are the prerequisites for rolling? What if I'm not strong?** The only prerequisites we ask for are the ability to swim (please!) and a willingness to be underwater. Rolling is not a strength exercise; it's about muscle memory and separation of upper and lower body. People of all shapes and sizes can learn to roll!
