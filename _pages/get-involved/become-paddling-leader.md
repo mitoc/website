@@ -10,7 +10,7 @@
 
 ### What is the MITOC Paddling Leader Program?
 
-The goal of the MITOC Paddling Leader Program is to provide the proper training and resources to outstanding and dedicated members interested in leading or co-leading paddling trips with MITOC. Each paddlesport (sea kayaking, white water kayaking, canoeing, ect) offers a unique leadership development program with specific requirements. Prospective leaders will work directly with the chair of their respective paddlesport to further develop and demonstrate their on-the-water leadership skills. Those who complete the program will be designated as a paddling leader and will be welcome to lead/ co-lead MITOC paddling trips and enjoy leader benefits.
+The goal of the MITOC Paddling Leader Program is to provide the proper training and resources to outstanding and dedicated members interested in leading or co-leading paddling trips with MITOC. Each paddlesport (sea kayaking, white water kayaking, canoeing, ect) offers a unique leadership development program with specific requirements. Prospective leaders will work directly with the chair of their respective paddlesport to further develop and demonstrate their on-the-water leadership skills. Those who complete the program will be designated as a paddling leader and will be welcome to lead / co-lead MITOC paddling trips and enjoy leader benefits.
 
 ### What is expected of a MITOC Paddling Leader?
 
@@ -29,7 +29,7 @@ The goal of the MITOC Paddling Leader Program is to provide the proper training 
 
 ### How do I become a leader?
 
-Please fill out [this form](https://docs.google.com/spreadsheet/embeddedform?formkey=dDJXaUFKRjMzN3p1MVBsSkw0VFBoZFE6MQ) and be sure to specify which paddle sport for which you are interested in taking a leadership role. This is an informal "resume" summarizing both your paddling experience and outdoor leadership experience. This form should be considered as a “sign-up” that will put you in contact with the appropriate paddling chair so that you can get started with your leadership development program. Prospective leaders will be assigned a "Leader" or "Co-leader" rating based on their completion of the program.
+Please email [boathouse-mgr@mit.edu](mailto:boathouse-mgr@mit.edu) and be sure to specify which paddle sport for which you are interested in taking a leadership role. Include an informal "resume" summarizing both your paddling experience and outdoor leadership experience. This email should be considered as a “sign-up” that will put you in contact with the appropriate paddling chair so that you can get started with your leadership development program. Prospective leaders will be assigned a "Leader" or "Co-leader" rating based on their completion of the program.
 
 ### I want to become a leader but I'm not ready yet.
 
