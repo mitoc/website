@@ -129,7 +129,7 @@ Absolutely not. Gear is not considered returned until it has been secured inside
 
 #### Is there a time limit on rentals?
 
-During the month of January (Winter School), all gear must be returned by Wednesday of the next week after it is checked out. The rest of the year, rentals are limited to 10 weeks. Cabin keys, restricted gear, and boats have different rules.
+During the month of January (Winter School), all gear must be returned during Tuesday office hours of the week after it is checked out, no exceptions. The rest of the year, rentals are limited to 10 weeks. Cabin keys, restricted gear, and boats have different rules.
 
 If we need gear for club trips, we will announce a gear recall by email. If there is a gear recall, you must return any gear you have checked out.
 
@@ -140,6 +140,14 @@ If we need gear for club trips, we will announce a gear recall by email. If ther
 #### Do I have to be an MIT student/affiliate to rent gear?
 
 No. MITOC is open to all.
+
+</div>
+
+<div class="well" markdown="1">
+
+#### Can I get help paying for rentals?
+
+Yes. MITOC offers no-questions-asked [financial aid](/about/financial-aid) for MIT students, including waived rental fees for official MITOC trips. Just let the desk worker know you'd like the fee waived, or email [mitoc-trez@mit.edu](mailto:mitoc-trez@mit.edu) with questions.
 
 </div>
 

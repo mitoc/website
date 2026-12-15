@@ -22,8 +22,6 @@ Any questions should be directed to (and only to) intervale-mgr@mit.edu. Please 
 
 [Reservation Request Form.](https://goo.gl/forms/mw87HujKgeDa6IHF3)
 
-[Key-Holder Checklist](https://docs.google.com/document/d/1olLBxupFCJXJ_ZkZcpHBeqHmB6bK_mYhD0MV_qtUlLk/edit?usp=sharing)
-
 
 * * *
 

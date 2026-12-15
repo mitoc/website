@@ -18,7 +18,7 @@ Items highlighted in <span style="color: red">red</span> require a safety review
 
 ### Financial aid
 
-If you are an MIT student renting gear for a MITOC trip and this cost is prohibitive to your participation, please email [mitoc-owner@mit.edu](mailto:mitoc-owner@mit.edu) to ask about this fee being waived. If you are a non-MIT student please feel free to email to ask about financial assistance options.
+If you are an MIT student renting gear for a MITOC trip and this cost is prohibitive to your participation, we will gladly waive the rental fee. See our [financial aid page](/about/financial-aid) for details, or email [mitoc-trez@mit.edu](mailto:mitoc-trez@mit.edu). If you are a non-MIT student, please feel free to email to ask about financial assistance options.
 
 
 <div class="row" markdown="1">

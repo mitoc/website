@@ -8,13 +8,13 @@
       - /images/cabins/pic4.jpg
 ---
 
-MITOC has two cabins in New Hampshire: [Camelot](/rentals/camelot) and [Intervale](/rentals/intervale). Camelot is near the southwest corner of the White Mountains region and is about 2.5 hours from Boston. Intervale is in the eastern part of the White Mountains and is about 3.5 hours from Boston. The cabins are an incredible resource and we are very fortunate to have them available to the MITOC community.
+MITOC has two cabins in New Hampshire: [Camelot](/rentals/camelot) and [Intervale](/rentals/intervale). Camelot is near the southwest corner of the White Mountains region and is about 2.5 hours from Boston. Intervale is in the eastern part of the White Mountains and is about 3-3.5 hours from Boston. The cabins are an incredible resource and we are very fortunate to have them available to the MITOC community.
 
 **Explicit prior permission from the appropriate cabin manager is STRICTLY REQUIRED for ALL USES of either property (including camping). If you visit either cabin without permission, that is trespassing and we (or our neighbors) WILL call the police.** The cabin managers may be reached at [camelot-mgr@mit.edu](mailto:camelot-mgr@mit.edu) or [intervale-mgr@mit.edu](mailto:intervale-mgr@mit.edu).
 
 ### Cabin usage procedures
 
-All MITOC members may camp on the property of either cabin. Each member may be accompanied by up to one non-member. Prior permission from the cabin managers is always required and payment must be submitted [online](/pay) in advance. "Camping" includes the use of outbuildings such as the lean-to at Camelot or the yurt at Intervale.
+All MITOC members may camp on the Camelot property. At Intervale, only keyholders may camp (see the [Intervale page](/rentals/intervale)). Each member may be accompanied by up to one non-member. Prior permission from the cabin managers is always required and payment must be submitted [online](/pay) in advance. "Camping" includes the use of outbuildings such as the lean-to at Camelot or the yurt at Intervale.
 
 Only trained "keyholders" can unlock the cabins. Keyholders may admit non-keyholders into each cabin at their sole discretion and are personally responsible for the condition of the cabin and the behavior of their guests. Keyholder status is specific to each cabin. Prior permission from the cabin managers is always required and payment must be submitted [online](/pay) in advance.
 
