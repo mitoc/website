@@ -72,7 +72,7 @@ on **Friday, December 6th @ 7:30 PM** in [MIT Building 26-100](http://whereis.mi
 **_$5 with a valid MIT ID or $10 for General Admission_**
 
 **Purchase your ticket today online!**<br/>
-Click [here](/pay) or go to the Pay MITOC link abovew
+Click [here](/pay) or go to the Pay MITOC link above
 and under Trip and Event Fees,<br/>
 select your ticket type,<br/>
 quantity, and add your email address to the "Comments"<br/>
@@ -255,7 +255,7 @@ MITOC and [MIT LSC](http://lsc.mit.edu/) are pleased to bring you
 
 ### "[Reel Rock 12](https://reelrocktour.com/)"
 
-on **Friday, Decemer 8th @ 7:30 PM** in [MIT Building 26-100](http://whereis.mit.edu/?go=26)
+on **Friday, December 8th @ 7:30 PM** in [MIT Building 26-100](http://whereis.mit.edu/?go=26)
 
 **_$5 with a valid MIT ID or $10 for General Admission_**
 

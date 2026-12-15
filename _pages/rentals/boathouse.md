@@ -20,7 +20,7 @@ To rent from the boathouse you must be a boathouse keyholder and have deposit ch
    1. Surfing trips: [surfing float plan form](https://docs.google.com/forms/d/e/1FAIpQLSfq2dPflqOhqm1Mx2BidpcMTupy9lQolC72kjGcPlB4M2NztQ/viewform).
 2. Once approved by the activity chairs, make an [online pre-payment](/pay) for your equipment and send your receipt to the boathouse manager at the same email ([boathouse-mgr@mit.edu](mailto:boathouse-mgr@mit.edu)). The boathouse manager will check your deposit checks and provide access to the boathouse lockbox. *The boathouse can only be accessed by non-MIT affiliates on weekdays 6am to 7pm*.
 
-As with other MITOC gear, each member can rent gear only for herself and one other person. Boathouse keyholders may borrow more than two boats so long as there is at least one MITOC member in the group for every two boats rented. Official MITOC trips also take precedence over individual rentals, so check that there are no conflicting trips scheduled on the MITOC [trip page](https://mitoc-trips.mit.edu/trips/). If you end up NOT taking out your boat because of “prohibitive weather conditions”, let the chairs know as soon as possible, and you will be able to use the payment made for any future MITOC rentals (NO refunds will be processed).
+As with other MITOC gear, each member can rent gear only for themselves and one other person. Boathouse keyholders may borrow more than two boats so long as there is at least one MITOC member in the group for every two boats rented. Official MITOC trips also take precedence over individual rentals, so check that there are no conflicting trips scheduled on the MITOC [trip page](https://mitoc-trips.mit.edu/trips/). If you end up NOT taking out your boat because of “prohibitive weather conditions”, let the chairs know as soon as possible, and you will be able to use the payment made for any future MITOC rentals (NO refunds will be processed).
 
 ### Gear Pickup and Return
 1. Go to the [boathouse](https://maps.app.goo.gl/TN4WHr7x9p8Lb5uH7) and pick up your gear. Use the paper rentals form to sign out all the gear you take. **Remember to leave the key in the lockbox for other renters**. Have a fun, safe, trip! Respect the boats and don’t let them get stolen.
@@ -84,7 +84,7 @@ If the boats were used in saltwater, please rinse them off before returning them
         <td>$1</td>
     </tr>
     <tr>
-        <td>Kayak paddle (if rented separetly from kayak)</td>
+        <td>Kayak paddle (if rented separately from kayak)</td>
         <td>$150</td>
         <td>$2</td>
     </tr>

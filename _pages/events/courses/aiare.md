@@ -6,14 +6,14 @@ The club typically organizes an AIARE I style course after Winter School. This i
 
 *   Planning / Team Management
 *   Identifying potential avalanche terrain
-*   Idendifying terrain and weather and it's effects on avalanches
+*   Identifying terrain and weather and their effects on avalanches
 *   Pit-work including compression tests
-*   Avalanche Resuce using beacons, probes and shovels (typically in the field on Mt. Washington).
+*   Avalanche Rescue using beacons, probes and shovels (typically in the field on Mt. Washington).
 *   Many before / after pictures and videos
 
 ### When {: #aire-when }
 
-2 x 10-hr days (whole weekend). Trip will be annonced on the mitoc-announce@mit.edu mailing list. Typically in February, after Winter School.
+2 x 10-hr days (whole weekend). Trip will be announced on the mitoc-announce@mit.edu mailing list. Typically in February, after Winter School.
 
 ### Where {: #aire-where }
 
@@ -21,4 +21,4 @@ White Mountains (likely Pinkham Notch or Crawford Notch) evenings at the Interva
 
 ### Who {: #aire-who } 
 
-Skiiers, Snowboarders, Hikers, Mountaineers and Ice Climbers. Anyone who loves to play in deep powder (or happens to play near it).
+Skiers, Snowboarders, Hikers, Mountaineers and Ice Climbers. Anyone who loves to play in deep powder (or happens to play near it).

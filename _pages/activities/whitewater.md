@@ -41,7 +41,7 @@ This is a micro synopsis of what is covered in the Gear & Safety class, at Pool 
     - Run rapids without scouting (if on your own)
 
 3. River Features to Avoid
-    - **Strainers:** obstacles that letter water through but stop you, for example, a tree in the river. Less obvious: a sieve.
+    - **Strainers:** obstacles that let water through but stop you, for example, a tree in the river. Less obvious: a sieve.
     - **Nasty holes.** Read river descriptions before you go, and avoid ones that are shaped like frowns. Holes that are “keepers” will retain your boat, or even you when out of your boat. Your best strategy when in one of those is to curl into a ball and hope you sink deep enough to catch the tongue of current on the bottom.
     - **Pinning rocks** or undercut rocks. Again, read a good river guide and go with someone who knows the river. Learn to identify funny-looking water and other cues that something is amiss. As a general precaution, when approaching a rock you can’t avoid, lean towards it. You’ll be able to push off and move on.
 

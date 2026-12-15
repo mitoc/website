@@ -109,7 +109,7 @@ In order to make a reservation a Keyholder must:
 
 ### Reservation Procedure for Official MITOC Programming
 
-Please get in touch with us as early as possible about official club programming. Major club events (e.g. Winter School) typically recieve extra support from the cabin managers.
+Please get in touch with us as early as possible about official club programming. Major club events (e.g. Winter School) typically receive extra support from the cabin managers.
 
 1. Fill out the [Reservation Request Form](https://goo.gl/forms/mw87HujKgeDa6IHF3). **NOTE:** You can simply link the mitoc-trips page as opposed to providing full contact information for your group. For club programming like School of Rock, you may ask us to block out weekends months in advance while you finalize your plans.
 1. A Cabin Manager will confirm receipt of your request and block off the relevant days on the calendar. Official club programming is exempt from the property exclusive fee.

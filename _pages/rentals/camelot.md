@@ -30,7 +30,7 @@ The parking lot is a gravel off-street lot with room for about {{ site.data.bunk
 
 Campfires are only allowed in the fire ring in front of the cabin. Burn only dead wood from around the grounds or split logs from under the cabin. **Wood in the wood shed is for heating only and may not be used for campfires.** Do not cut down or otherwise damage standing trees. Do not use any accelerants. Keep campfires small and ensure that they are attended at all times.
 
-Users are expected to thororughly clean the cabin before departure. There is no trash collection, so you must take all trash and perishable food with you. Always sweep the floors and sterilize all the counters. We have mice and squirrels that can get into the cabin, so please don't leave them anything to eat!
+Users are expected to thoroughly clean the cabin before departure. There is no trash collection, so you must take all trash and perishable food with you. Always sweep the floors and sterilize all the counters. We have mice and squirrels that can get into the cabin, so please don't leave them anything to eat!
 
 Although Camelot is in a remote location, our closest neighbors are within earshot (you can just barely see their house though the trees in the winter). Please be respectful and keep the noise down at night. Occasionally we find trash dumped in the parking area. Even if it is not your trash, please take it with you so that our property does not become an eyesore.
 

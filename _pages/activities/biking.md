@@ -20,7 +20,7 @@ Note that these rides are cancelled if the ground is too wet, because the trails
 
 There should be a mountain biking trip happening pretty much every weekend when there isn't snow on the ground!
 
-Throught the Spring and Summer weekend rides are held at a variety of locations in New England. Favorites include Bear Brook, NH or the Kingdom Trails, VT. These rides are at a leisurely pace and suitable for everyone.
+Throughout the Spring and Summer weekend rides are held at a variety of locations in New England. Favorites include Bear Brook, NH or the Kingdom Trails, VT. These rides are at a leisurely pace and suitable for everyone.
 
 The Eastern Collegiate Cycling Conference (ECCC) mountain biking racing season starts on the second weekend in September. From then on there's racing every weekend through the end of October. Racing is great fun, and quite a different experience from regular biking. Plus there's competition for almost any level of experience. I intend to race almost every weekend and I encourage you to give come along and give it a try.
 

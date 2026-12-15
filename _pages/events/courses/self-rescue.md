@@ -1,6 +1,6 @@
 ### When
 
-1 whole weekend. Trip will be annonced on the climbers@mit.edu mailing. Interested trip leaders may take the course elsewhere and receive the same reimbursment. As there is quite a bit of interested in this course we will try to run one each spring and fall. If curious about the trip then please contact the climbing chair: [climbing-chair@mit.edu](mailto:climbing-chair@mit.edu).
+1 whole weekend. Trip will be announced on the climbers@mit.edu mailing list. Interested trip leaders may take the course elsewhere and receive the same reimbursement. As there is quite a bit of interest in this course we will try to run one each spring and fall. If curious about the trip then please contact the climbing chair: [climbing-chair@mit.edu](mailto:climbing-chair@mit.edu).
 
 ### Where
 
@@ -31,7 +31,7 @@ Techniques:*   Friction hitches / load releasable knots
 *   Double-length runner(s)
 *   Rope if you have one
 *   Trad gear if you have it
-*   Ti-bloc / several prussiks
+*   Ti-bloc / several prusiks
 *   Gri-gri if you have one
 *   Locking carabiners (5-6)
 

@@ -1,4 +1,4 @@
-The club typically organizes a Crevasse Rescue and Glacier Travel course in the spring in prepration for member's summer expeditions. This is a two-day course held in the Whites focusing mostly on field work (see topics below).
+The club typically organizes a Crevasse Rescue and Glacier Travel course in the spring in preparation for members' summer expeditions. This is a two-day course held in the Whites focusing mostly on field work (see topics below).
 
 ### Topics Include {: #glacier-topics } 
 
@@ -30,7 +30,7 @@ Mountaineers and Alpine Climbers
 *   Plastic or suitable boots
 *   Crampons / Microspikes depending on the weather
 *   Mountaineering Axe
-*   Prussiks (2)
+*   Prusiks (2)
 *   Cordelette
 *   Locking & Non-locking carabiners
 *   Winter clothes (suitable for Mt. Washington)
@@ -53,7 +53,7 @@ These are things that the individual should look over and be familiar with BEFOR
 *   Clove Hitch
 *   Munter Hitch
 *   Munter / Mule combination
-*   Prussik, Klemheist
+*   Prusik, Klemheist
 *   Girth hitch
 *   Flat overhand
 
