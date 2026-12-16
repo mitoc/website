@@ -20,7 +20,7 @@ Because desk workers are entrusted with significant power and responsibility, we
 ### What can I use MITOC desk credit for?
 
 * Any payment to MITOC (trip, membership, & rental fees, as well as purchasables) can be made with desk credit.
-* Safety courses offered through the MITOC trips page (WFA, WFR, AIARE, Climbing Rescue) can be (fully or partially) paid for with desk credit ([details](/events/courses#subsidies)).
+* Safety courses can be (fully or partially) paid for with desk credit ([details](/events/courses#subsidies)). Courses do not have to be organized by MITOC. Safety courses include WFA, WFR, climbing rescue, etc. Request reimbursement after the course, but within the [60-day reimbursement deadline](/about/get-reimbursed).
 
 ### What are the obligations of being a desk worker?
 

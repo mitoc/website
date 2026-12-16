@@ -8,51 +8,74 @@
       - /images/courses/pic4.jpg
 ---
 
-MITOC organizes various courses throughout the year. We recommend joining the mitoc-announce mailing list and the appropriate activity [mailing list](/mailing-lists) to stay informed. Leaders can receive a $100 subsidy for every 2 trips led in the past year; see bottom of page for more.
+MITOC organizes several safety courses throughout the year. We recommend joining the mitoc-announce mailing list and the appropriate activity [mailing list](/mailing-lists) to stay informed.
+
+<div class="alert alert-info" markdown="1">
+**Leaders:** MITOC offers leader subsidies and desk credit to help offset safety course costs. [See subsidies, desk credit, and how to get reimbursed](#subsidies).
+</div>
+
+**Jump to:** [Wilderness First Aid](#wfa) · [Self Rescue](#self-rescue) · [Avalanche (AIARE 1)](#aiare) · [Subsidies & Desk Credit](#subsidies)
+
+---
 
 ### Wilderness First Aid
+{: #wfa }
 
-Wilderness Medicine differs significantly from standard first aid courses and other training that is oriented toward urban environments. This course teaches how to manage medical emergencies when hospitals and rescue services may not be available for an extensive time period. We prepare students for emergency situations that involve prolonged patient care, severe environments, and improvised equipment. Unlike some programs, this is not teaching urban first aid in the outdoors.
+Wilderness medicine differs significantly from standard first aid courses and other training that is oriented toward urban environments. This course teaches how to manage medical emergencies when hospitals and rescue services may not be available for an extended period. We prepare students for emergency situations that involve prolonged patient care, severe environments, and improvised equipment. Unlike some programs, this is not urban first aid taught outdoors.
 
-MITOC hosts an annual WFA course in the fall. Dates and signups will be announced on the mitoc-announce mailing list.
+* **When:** Two full days, annually in the fall. Announced on the [mitoc-announce mailing list](/mailing-lists).
+* **Where:** On MIT's campus.
+* **Who:** Anyone who spends time in the backcountry. Especially relevant for [Winter School leaders](/get-involved/become-ws-leader): WFA or higher is required for B and C primary leaders.
+
+---
 
 ### Self Rescue
+{: #self-rescue }
 
-If your partner was hit by rockfall and hanging unconscious on the rope below, would you know how to escape the belay and rappel down to them to administer first aid? Could you do it quickly? Every climber should know how to deal with an emergency in the vertical realm, but the truth is that most don’t. Do you?
+If your partner was hit by rockfall and hanging unconscious on the rope below, would you know how to escape the belay and rappel down to them to administer first aid? Could you do it quickly? Every climber should know how to deal with an emergency in the vertical realm, but the truth is that most don't. Do you?
 
-{% template panel.html title: "Details" id: "selfrescue-detail-panel" %}
+* **When:** One weekend (two full days), usually in the fall. Announced on the [climbers@mit.edu mailing list](/mailing-lists).
+* **Where:** North Conway, NH. Participants can usually stay at the MITOC cabin in Intervale on Friday and Saturday nights.
+* **Who:** Climbers who are familiar with anchors and placing trad gear and who are getting into multi-pitch and alpine climbing. Previous multi-pitch experience is expected. Strongly recommended for [climbing leaders](/get-involved/become-climbing-leader).
+
+{% template panel.html title: "Details: topics, prerequisites, and gear" id: "selfrescue-detail-panel" %}
   {% include_relative courses/self-rescue.md %}
 {% endtemplate %}
 
-### Avalanche Awareness
+---
 
-Avalanches range in size and magnitude but can happen in many backcountry mountain situations. Whether skiing, hiking or climbing you should be aware of potential avalanche risks and how to identify potential avalanche situations. In the event that an avalanche does occur, proper training is the best hope for a rescue.
+### Avalanche Awareness (AIARE 1)
+{: #aiare }
 
-{% template panel.html title: "Details" id: "aiare-detail-panel" %}
+Avalanches range in size and magnitude and can happen in many backcountry mountain settings. Whether skiing, hiking, or climbing, you should be able to recognize avalanche terrain and identify potentially dangerous conditions. If an avalanche does occur, proper training is the best hope for a rescue. MITOC typically organizes an AIARE 1 course, the standard recreational avalanche course in North America, taught by a professional guide service.
+
+* **When:** Typically February, after Winter School. Either three days (one classroom day and two field days) or two field days plus online coursework. Announced on the [mitoc-announce mailing list](/mailing-lists).
+* **Where:** Intervale, NH, with field days on Mount Washington or in Crawford Notch, conditions permitting.
+* **Who:** Anyone who travels in or near avalanche terrain: skiers, snowboarders, hikers, mountaineers, and ice climbers. You need to be able to travel in snowy, steep terrain on skis, a splitboard, or snowshoes. This is an avalanche course, not a ski course.
+
+{% template panel.html title: "Details: topics and gear" id: "aiare-detail-panel" %}
   {% include_relative courses/aiare.md %}
 {% endtemplate %}
 
-### Crevasse Rescue and Glacier Travel
+---
 
-Glaciers are a common medium necessary to climb some of the bigger peaks in the world. When crossing glaciers, however you will come across snow bridges and crevasses. Learning proper technique for crossing this terrain is covered in the course as well as rescuing someone from a crevasse.
+### Subsidies & Desk Credit
+{: #subsidies }
 
-{% template panel.html title: "Details" id: "glacier-detail-panel" %}
-  {% include_relative courses/glacier.md %}
-{% endtemplate %}
+MITOC provides course subsidies to help offset the cost of learning outdoor safety skills. Courses do not have to be organized by MITOC. Safety courses include WFA, WFR, WFR recert, AIARE, rock rescue, glacier travel, swiftwater rescue, etc. If you're not sure whether your course qualifies, contact the treasurer at [mitoc-trez@mit.edu](mailto:mitoc-trez@mit.edu).
 
+#### Leader subsidy
 
-### Subsidies
-
-MITOC provides course subsidies to help offset the cost of learning outdoor safety skills.
-
-**As of October 19, 2026, the leader subsidy is $100 toward a safety course for every 2 MITOC trips (of any kind) you have led or co-led in the past year.** The same trip cannot count for multiple subsidies. Safety courses include WFA, WFR, WFR recert, AIARE, rock rescue, glacier travel, swiftwater rescue, etc.
+**As of October 19, 2026, the leader subsidy is $100 toward a safety course for every 2 MITOC trips (of any kind) you have led or co-led in the past year.** The same trip cannot count toward multiple subsidies.
 
 #### Desk credit
-[Desk credit](/get-involved/become-desk-worker) can be used to pay (get reimbursed) for any safety course. Safety courses do not have to be mitoc organized. If there is ambiguity as to whether your safety course would qualify (not directly listed on this webpage), contact the [leader coordinator](/about/board-of-directors). 
+
+[Desk credit](/get-involved/become-desk-worker) can be used to pay for (get reimbursed for) any safety course.
 
 #### How to get reimbursed
-Unless stated otherwise on a trip website, pay the course cost to the provider in full, then request reimbursement for the subsidy amount using the form on [get reimbursed](/about/get-reimbursed). **You must request reimbursement after completing the course, but before the [60-day reimbursement deadline](/about/get-reimbursed) is up.** Late requests may be delayed or denied.
 
-You can combine desk credit and leader subsidies for the same course. But you may only request one reimbursement per course, so wait until you fulfill the criteria for both (while still meeting the 60-day deadline).
+Unless the trip page says otherwise, pay the course cost to the provider in full, then request reimbursement for the subsidy amount using the form on [get reimbursed](/about/get-reimbursed). **You must request reimbursement after completing the course, but before the [60-day reimbursement deadline](/about/get-reimbursed) is up.** Late requests may be delayed or denied.
 
-Course subsidies are non-transferable -- your leader subsidy and desk credit can only be used to pay for courses you take.
+You can combine desk credit and a leader subsidy for the same course. However, you may only request one reimbursement per course, so wait until you meet the criteria for both (while still meeting the 60-day deadline).
+
+Course subsidies are non-transferable: your leader subsidy and desk credit can only be used to pay for courses you take.
