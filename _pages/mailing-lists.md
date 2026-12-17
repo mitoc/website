@@ -9,88 +9,88 @@ Please note: should you wish to **unsubscribe** from any of these mailing lists,
 
 ### General Lists
 
-**[mitoc-announce](http://mailman.mit.edu/mailman/listinfo/mitoc-announce)**
+**[mitoc-announce](https://mailman.mit.edu/mailman/listinfo/mitoc-announce)**
 : official MITOC announcements. This is a low-traffic list, and it is recommended that all members subscribe.
 
-**[mitoc-trip-announce](http://mailman.mit.edu/mailman/listinfo/mitoc-trip-announce)**
-: Once-weekly automated digest of all [upcoming MITOC trips](http://mitoc-trips.mit.edu/trips/). Alternatively, [subscribe to the RSS feed](https://mitoc-trips.mit.edu/trips.rss).
+**[mitoc-trip-announce](https://mailman.mit.edu/mailman/listinfo/mitoc-trip-announce)**
+: Once-weekly automated digest of all [upcoming MITOC trips](https://mitoc-trips.mit.edu/trips/). Alternatively, [subscribe to the RSS feed](https://mitoc-trips.mit.edu/trips.rss).
 
 
-**[mitoc](http://mailman.mit.edu/mailman/listinfo/mitoc)**
+**[mitoc](https://mailman.mit.edu/mailman/listinfo/mitoc)**
 : member announcements of upcoming hiking and other general interest trips, request for general outdoors information, trip reports. The mitoc list has over 2,500 subscribers. Please consider that figure before emailing the list.
 
 ### Lists by Activity
 
-**[climbers](http://mailman.mit.edu/mailman/listinfo/climbers)**
+**[climbers](https://mailman.mit.edu/mailman/listinfo/climbers)**
 : discussions about indoor & outdoor climbing, announcements of member climbing trips, attempts to find climbing partners, climbing trip reports
 
-**[climbing-wall](http://mailman.mit.edu/mailman/listinfo/climbing-wall)**
+**[climbing-wall](https://mailman.mit.edu/mailman/listinfo/climbing-wall)**
 : information about the climbing wall, climbing wall hours, climbing wall questions
 
-**[climber-yoga](http://mailman.mit.edu/mailman/listinfo/climber-yoga)**
+**[climber-yoga](https://mailman.mit.edu/mailman/listinfo/climber-yoga)**
 : details about climber-oriented yoga classes coordinated by MITOC
 
-**[paddle](http://mailman.mit.edu/mailman/listinfo/paddle)**
+**[paddle](https://mailman.mit.edu/mailman/listinfo/paddle)**
 : discussions about white-water, flatwater, and sea kayaking and canoeing; announcements of paddling trips; paddling trip reports
 
-**[surfers](http://mailman.mit.edu/mailman/listinfo/surfers)**
+**[surfers](https://mailman.mit.edu/mailman/listinfo/surfers)**
 : all things surfing related including trips and lessons
 
-**[mitoc-bcski](http://mailman.mit.edu/mailman/listinfo/mitoc-bcski)**
+**[mitoc-bcski](https://mailman.mit.edu/mailman/listinfo/mitoc-bcski)**
 : discussions about backcountry skiing, announcements of member backcountry trips, attempts to find skiing partners, backcountry trip reports.
 
-**[mountaineering](http://mailman.mit.edu/mailman/listinfo/mountaineering)**
+**[mountaineering](https://mailman.mit.edu/mailman/listinfo/mountaineering)**
 : all things mountaineering
 
-**[mitoc-bike](http://mailman.mit.edu/mailman/listinfo/mitoc-bike)**
+**[mitoc-bike](https://mailman.mit.edu/mailman/listinfo/mitoc-bike)**
 : all things mountain biking: trips, reports and discussion
 
-**[mitoc-wind](http://mailman.mit.edu/mailman/listinfo/mitoc-wind)**
+**[mitoc-wind](https://mailman.mit.edu/mailman/listinfo/mitoc-wind)**
 : all things related to windsurfing and other wind sports
 
-**[mitoc-expeditions](http://mailman.mit.edu/mailman/listinfo/mitoc-expeditions)**
+**[mitoc-expeditions](https://mailman.mit.edu/mailman/listinfo/mitoc-expeditions)**
 : expedition team (advanced mountaineering)
 
-**[mitoc-mountainrunning](http://mailman.mit.edu/mailman/listinfo/mitoc-mountainrunning)**
+**[mitoc-mountainrunning](https://mailman.mit.edu/mailman/listinfo/mitoc-mountainrunning)**
 : all things about running in the mountains
 
 ### Regional Lists
 
 If you're a MITOC member or alum living outside the Boston area, check out these regional lists for outdoorsy stuff in your area.
 
-**[mitoc-bayarea](http://mailman.mit.edu/mailman/listinfo/mitoc-bayarea)**
+**[mitoc-bayarea](https://mailman.mit.edu/mailman/listinfo/mitoc-bayarea)**
 : San Francisco Bay Area
 
-**[mitoc-socal](http://mailman.mit.edu/mailman/listinfo/mitoc-socal)**
+**[mitoc-socal](https://mailman.mit.edu/mailman/listinfo/mitoc-socal)**
 : Southern California
 
-**[mitoc-seattle](http://mailman.mit.edu/mailman/listinfo/mitoc-seattle)**
+**[mitoc-seattle](https://mailman.mit.edu/mailman/listinfo/mitoc-seattle)**
 : Seattle, Washington
 
-**[mitoc-alps](http://mailman.mit.edu/mailman/listinfo/mitoc-alps)**
+**[mitoc-alps](https://mailman.mit.edu/mailman/listinfo/mitoc-alps)**
 : Alps region, Germany / Switzerland / Italy
 
-**[mitoc-rockies](http://mailman.mit.edu/mailman/listinfo/mitoc-rockies)**
+**[mitoc-rockies](https://mailman.mit.edu/mailman/listinfo/mitoc-rockies)**
 : US Rocky Mountain region - Colorado, New Mexico and Wyoming
 
 ### Other Lists
 
-**[cabin-helpers](http://mailman.mit.edu/mailman/listinfo/cabin-helpers)**
+**[cabin-helpers](https://mailman.mit.edu/mailman/listinfo/cabin-helpers)**
 : For anyone who wants to help out with the cabin's ongoing improvements and maintenance.
 
-**[mitoc-gear](http://mailman.mit.edu/mailman/listinfo/mitoc-gear)**
+**[mitoc-gear](https://mailman.mit.edu/mailman/listinfo/mitoc-gear)**
 : gear tips and tricks, questions about gear, available sales and deals
 
-**[mitoc-housing](http://mailman.mit.edu/mailman/listinfo/mitoc-housing)**
+**[mitoc-housing](https://mailman.mit.edu/mailman/listinfo/mitoc-housing)**
 : All things housing - solicitations for roommates, subletting, etc.
 
-**[mitoc-training](http://mailman.mit.edu/mailman/listinfo/mitoc-training)**
+**[mitoc-training](https://mailman.mit.edu/mailman/listinfo/mitoc-training)**
 : mountaineering committee list: information, discussion, and coordination of training sessions and major mountaineering excursions.
 
-**[metrorock-announce](http://mailman.mit.edu/mailman/listinfo/metrorock-announce)**
+**[metrorock-announce](https://mailman.mit.edu/mailman/listinfo/metrorock-announce)**
 : announcements for the free shuttle from MIT campus to MetroRock Boston
 
-**[conservation](http://mailman.mit.edu/mailman/listinfo/conservation)**
+**[conservation](https://mailman.mit.edu/mailman/listinfo/conservation)**
 : topics related to environmental conservation, trail building, animal rescue
 
 ### Questions or problems?

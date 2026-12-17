@@ -34,6 +34,8 @@ We emphasize again: *reservation fees are not refundable.*
 
 ### A bit of history
 
-Both Camelot and Intervale were constructed entirely by MITOC members. Camelot was built on a shoestring budget in the 1960s. Intervale was built from a prefabricated cabin kit in the 1990s after the previous structure burned down. The keyholder system was created as a result of this fire.
+Both Camelot and Intervale were constructed entirely by MITOC members. Camelot was built on a shoestring budget in 1973, largely by MIT undergrads. Intervale was built from a prefabricated cabin kit in the 1990s after the previous structure burned down. The keyholder system was created as a result of this fire.
 
-Camelot and Intervale are maintained entirely by volunteer labor. If you would like to help with projects around the cabins, please sign up for the [cabin-helpers@mit.edu](http://mailman.mit.edu/mailman/listinfo/cabin-helpers) mailing list. We are currently in the earliest stages of planning for a new structure to be built on the Camelot property in the early 2020s.
+Camelot and Intervale are maintained entirely by volunteer labor. If you would like to help with projects around the cabins, please sign up for the [cabin-helpers@mit.edu](https://mailman.mit.edu/mailman/listinfo/cabin-helpers) mailing list.
+
+MITOC is building a new bunkhouse at Camelot, with safe, modern sleeping space for {{ site.data.bunkhouse_settings.facts.bunkhouse_capacity }} people. To read about the project, see how fundraising is going, or donate, visit the [Camelot bunkhouse pages](/camelot).

@@ -126,7 +126,7 @@ See the signup page [here](/join).
 
 ### Cabin Rentals
 
-Be sure to fill out the visitor log ([Camelot](https://docs.google.com/spreadsheet/viewform?formkey=dGdFZ1puZ2JiZktNeDNIZ0JXQ09OR1E6MQ#gid=0) or [Intervale](https://docs.google.com/spreadsheet/viewform?formkey=dFE4QTY2XzRLVVllY1VXcVNzWUxHYVE6MQ#gid=0)) when you pay for cabin rental.
+Be sure to fill out the visitor log ([Camelot](https://docs.google.com/forms/d/e/1FAIpQLSfNRvSboVdRpJWEhTcgFsOnmfvAGUHta9f9CGPOZ_jb1ePCKw/viewform) or [Intervale](https://docs.google.com/forms/d/e/1FAIpQLSc22jUpUnO277FWjp_hs0xinbAkn9xMBY2nziFbEraBUklV_g/viewform)) when you pay for cabin rental.
 
 Days spent on-site but not in the cabin (e.g. Yurt / Lean-to / camping) cost 0.5 person-days (i.e. half price of using the cabin.) Enter the total number of fractional days spent outside and full days spent inside in the form below.
 

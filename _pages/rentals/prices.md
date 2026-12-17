@@ -72,7 +72,7 @@ The backcountry touring skis have metal edges and use burlier boots with a wider
 
 {% include ski-price-table.html category = site.data.gear_prices.at_skiing %}
 
-**IMPORTANT:** We approve Alpine Touring and Splitboard equipment rental requests on a weekend-by-weekend basis. You can pick up skis during Thursday or Friday office hours and MUST return them during the next Tuesday office hours. Office hour calendar can be found here. (Longer rentals are rare and on a case-by-case basis.) 
+**IMPORTANT:** We approve Alpine Touring and Splitboard equipment rental requests on a weekend-by-weekend basis. You can pick up skis during Thursday or Friday office hours and MUST return them during the next Tuesday office hours. Office hour calendar can be found [here](/calendar). (Longer rentals are rare and on a case-by-case basis.) 
 
 Please submit the [rental request form](https://forms.gle/7tcaCrP4AtGFbPrz5) on Sunday or Monday before you want to rent. We will grant approvals on Tuesday or Wednesday. You will be approved for specific gear numbers and CANNOT substitute other items for any reason without explicit approval from the ski chairs (desk workers cannot grant this approval).
 

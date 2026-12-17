@@ -70,8 +70,8 @@ Following these steps does not automatically guarantee an upgrade to full leader
 For standard backcountry trips:
 
 *   **1 full leader:** up to 4 participants (5 total humans).
-*   **1 full leader + 1 co-leader:** up to 8 participants (10 total humans).
-*   **2 full leaders:** required for "spicy" (S+) trips with more difficult elements, such as long distances, scrambling, off-trail travel, or serious river crossings. These trips also need approval from the 3-Season Safety Committee.
+*   **1 full leader + 1 co-leader:** up to 8 participants (10 total humans - you can have more (co)leaders and take fewer participants).
+*   **2 full leaders:** required for "spicy" (S+) trips with more difficult elements, such as long distances, scrambling, off-trail travel, or serious river crossings. These trips also need approval from the [3-Season Safety Committee](mailto:mitoc-3ssc@mit.edu).
 
 Trips must also follow any local group size limits, such as those in the White Mountain National Forest.
 
@@ -90,4 +90,4 @@ Yes! If you have a Winter School leader rating, you can apply to be a 3-season l
 
 ### Questions?
 
-Contact [3s-hiking-chair@mit.edu](mailto:3s-hiking-chair@mit.edu). To report a safety concern about a participant, co-leader, or leader, email the 3-Season Safety Committee at [mitoc-3ssc@mit.edu](mailto:mitoc-3ssc@mit.edu).
+Contact [3s-hiking-chair@mit.edu](mailto:3s-hiking-chair@mit.edu). To report a safety concern, email the 3-Season Safety Committee at [mitoc-3ssc@mit.edu](mailto:mitoc-3ssc@mit.edu).

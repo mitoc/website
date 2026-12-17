@@ -33,7 +33,7 @@ Please see the [boathouse rental information](https://mitoc.mit.edu/rentals/boat
 ### Useful Links:
 
 * [How to paddleboard](https://www.rei.com/learn/expert-advice/paddleboarding.html)
-* [MITOC SUP Safety](https://tinyurl.com/2ww98zvb)
+* [MITOC SUP Safety](https://docs.google.com/presentation/d/1_5jNkN7WfJXBfjbXi39gnshM8ttHkROo/edit?usp=sharing&rtpof=true&sd=true)
 * [List of locations around Boston](https://exploresup.com/locations/best-places-paddle-board-boston/)
 
 

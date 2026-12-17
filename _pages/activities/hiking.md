@@ -35,7 +35,7 @@ MITOC runs winter day hikes and backpacking trips during [Winter School](/events
 
 #### Trail running
 
-MITOC runs local trail runs at the [Middlesex Fells](https://www.mass.gov/locations/middlesex-fells-reservation) year-round. Watch the [trips page](https://mitoc-trips.mit.edu/trips/) and the [mitoc-mountainrunning](http://mailman.mit.edu/mailman/listinfo/mitoc-mountainrunning) list for upcoming runs.
+MITOC runs local trail runs at the [Middlesex Fells](https://www.mass.gov/locations/middlesex-fells-reservation) year-round. Watch the [trips page](https://mitoc-trips.mit.edu/trips/) and the [mitoc-mountainrunning](https://mailman.mit.edu/mailman/listinfo/mitoc-mountainrunning) list for upcoming runs.
 
 #### Leading trips
 
@@ -73,7 +73,7 @@ Prior permission from the cabin managers is required for all cabin use, includin
 ### Useful links
 
 *   [MITOC 3-season leader training slides (PDF)](/docs/MITOC_3SeasonHiking.pdf)
-*   [Mount Washington Observatory Higher Summits Forecast](https://www.mountwashington.org/weather/higher-summits-forecast/)
+*   [Mount Washington Observatory Higher Summits Forecast](https://mountwashington.org/weather/higher-summits-forecast/)
 *   [New England Trail Conditions](https://www.newenglandtrailconditions.com/)
 *   [Leave No Trace principles](https://lnt.org/why/7-principles/)
 

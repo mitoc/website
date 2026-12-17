@@ -111,7 +111,7 @@ In order to make a reservation a Keyholder must:
 
 Please get in touch with us as early as possible about official club programming. Major club events (e.g. Winter School) typically receive extra support from the cabin managers.
 
-1. Fill out the [Reservation Request Form](https://goo.gl/forms/mw87HujKgeDa6IHF3). **NOTE:** You can simply link the mitoc-trips page as opposed to providing full contact information for your group. For club programming like School of Rock, you may ask us to block out weekends months in advance while you finalize your plans.
+1. Fill out the [Reservation Request Form](https://docs.google.com/forms/d/e/1FAIpQLSf1KbK0vBzGEzAPjSjsk-VqZk1ovpt7xbnrp53CmyMILNio6w/viewform). **NOTE:** You can simply link the mitoc-trips page as opposed to providing full contact information for your group. For club programming like School of Rock, you may ask us to block out weekends months in advance while you finalize your plans.
 1. A Cabin Manager will confirm receipt of your request and block off the relevant days on the calendar. Official club programming is exempt from the property exclusive fee.
 1. A Cabin Manager will then email you specific, written approval to access the property. If relevant, you will also receive a cabin door code for your stay.
 1. Ensure that **everyone** in your group has signed [MITOC's Liability Waiver](https://mitoc-trips.mit.edu/profile/waiver/). As long as this is an official trip, this should be automatically handled by the trips website.
@@ -121,7 +121,7 @@ Please get in touch with us as early as possible about official club programming
 ### Reservation Procedure for Personal Use 
 All of these steps must be completed in order to legally access the property.
 
-1. Fill out the [Reservation Request Form](https://goo.gl/forms/mw87HujKgeDa6IHF3). **NOTE:** The full names and contact information of every member in your party is required.
+1. Fill out the [Reservation Request Form](https://docs.google.com/forms/d/e/1FAIpQLSf1KbK0vBzGEzAPjSjsk-VqZk1ovpt7xbnrp53CmyMILNio6w/viewform). **NOTE:** The full names and contact information of every member in your party is required.
 1. A Cabin Manager will email you specific, written approval to access the property. If relevant, you will also receive a cabin door code for your stay.
 1. Upon receiving approval, please submit a payment for your entire group at [Pay MITOC](https://mitoc.mit.edu/pay) and email the receipt as a reply to your approval email. If preferred, each member of the party may pay individually but you must collect all confirmation numbers and email them as a reply to your approval email. **Fees are non-refundable**.
 1. If any changes are needed to the reservation, confirm by email with the Cabin Managers no later than 1 day in advance of leaving for Intervale.
@@ -172,7 +172,7 @@ Between the hours of 10pm - 6am
 
 ### Conduct
 
-All official events at the cabin must follow all MIT rules including the [Alcohol Policy](https://handbook.mit.edu/alcohol) and the [Nondiscrimination Policy](https://handbook.mit.edu/nondiscrimination).
+All official events at the cabin must follow all MIT rules including the [Alcohol Policy](https://handbook.mit.edu/alcohol/) and the [Nondiscrimination Policy](https://handbook.mit.edu/nondiscrimination/).
 
 In summary the alcohol policy reads as below. For any updates refer to the link above.
 > “MIT prohibits any persons under the age of 21 from possessing or consuming alcohol. Additionally, MIT prohibits persons from providing, serving, or selling alcohol to any person, except as expressly allowed in Institute policy 9.11.2. Small social gatherings (usually considered to be 25 guests or fewer) at which alcohol is served to individuals over the age of 21 is not considered a violation of this policy.

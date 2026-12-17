@@ -16,7 +16,7 @@ Whitewater kayaking is highly technical, highly thrilling, and highly rewarding.
 
 ### How To Get Started With Paddling at MITOC!
 
-1. Join MITOC and get on the [paddle mailing list](http://mailman.mit.edu/mailman/listinfo/paddle).
+1. Join MITOC and get on the [paddle mailing list](https://mailman.mit.edu/mailman/listinfo/paddle).
 2. In the spring, sign up for Pool Sessions. These introduce you to the boat, how to exit it safely, and how to roll.
 3. Attend a Gear & Safety classroom session. These introduce you to basic skills and gear you need to run a river, and the safety considerations you have to know.
 4. Attend a Beginner River Trip (watch for announcements on the paddle list and check the events calendar on the website).

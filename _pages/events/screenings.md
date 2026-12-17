@@ -16,7 +16,7 @@ Screenings are posted on the [MITOC trips site](https://mitoc-trips.mit.edu/trip
 - **Film festival tours.** Each tour is a collection of short films from that year's festival, such as:
   - [Reel Rock](https://reelrocktour.com/): climbing films
   - [Vancouver International Mountain Film Festival (VIMFF)](https://vimff.org/): mountain and adventure films
-  - [No Man's Land Film Festival](https://www.nomanslandfilmfestival.org/): adventure films featuring women and genderqueer athletes
+  - [No Man's Land Film Festival](https://nomanslandfilmfestival.org/): adventure films featuring women and genderqueer athletes
   - [Backcountry Film Festival](https://winterwildlands.org/backcountry-film-festival/): films about human-powered winter adventure
 - **Documentaries.** Feature-length films about climbers, skiers, and the places they explore, such as *Mountain Queen: The Summits of Lhakpa Sherpa*, *The Dawn Wall*, and *Meru*.
 

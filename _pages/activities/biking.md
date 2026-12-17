@@ -12,7 +12,7 @@ New England is full of great singletrack, from rocky, rooty loops just outside B
 
 ### Mountain biking trips
 
-MITOC runs sporadic mountain biking day trips, mostly in the spring, summer, and fall. Trips are posted on the [trips page](https://mitoc-trips.mit.edu/trips/) and announced on the [mitoc mailing list](/mailing-lists) and the [mitoc-bike](http://mailman.mit.edu/mailman/listinfo/mitoc-bike) mailing list.
+MITOC runs sporadic mountain biking day trips, mostly in the spring, summer, and fall. Trips are posted on the [trips page](https://mitoc-trips.mit.edu/trips/) and announced on the [mitoc mailing list](/mailing-lists) and the [mitoc-bike](https://mailman.mit.edu/mailman/listinfo/mitoc-bike) mailing list.
 
 The mitoc-bike list is also a great place to find other folks to ride with!
 
@@ -29,10 +29,10 @@ Please return bikes clean, and let the [biking chair](mailto:mtnbike-chair@mit.e
 A few local favorites to check out:
 
 * **[Middlesex Fells](https://www.mass.gov/locations/middlesex-fells-reservation)** (Stoneham/Medford, MA): technical riding close to campus. The trails are heavily used, so please stay off them when they're wet or muddy to avoid erosion.
-* **[Bear Brook State Park](https://www.nhstateparks.org/visit/state-parks/bear-brook-state-park)** (Allenstown, NH): a large trail network with something for every ability level.
+* **[Bear Brook State Park](https://www.nhstateparks.org/find-parks-trails/bear-brook-state-park/)** (Allenstown, NH): a large trail network with something for every ability level.
 * **[Kingdom Trails](https://www.kingdomtrails.org/)** (East Burke, VT): one of the best-known trail networks in the Northeast, with miles of flowy, well-maintained singletrack.
 
-If you're interested in racing, the [Eastern Collegiate Cycling Conference (ECCC)](https://eccc.bike/) runs a collegiate mountain bike race season every fall.
+If you're interested in racing, check out [MIT Cycling](https://cycling.mit.edu) and the [Eastern Collegiate Cycling Conference](https://www.eccc-cycling.com/), which runs a collegiate mountain bike race season each fall.
 
 ### Questions?
 

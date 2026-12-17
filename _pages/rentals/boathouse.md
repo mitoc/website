@@ -8,10 +8,10 @@
       - /images/boathouse/pic4.jpg
 ---
 
-MITOC's boathouse ([building N52](https://maps.app.goo.gl/TN4WHr7x9p8Lb5uH7)) has equipment for canoeing, whitewater, sea kayaking, and surfing. Get on the [paddle mailing list](http://mailman.mit.edu/mailman/listinfo/paddle) to hear about awesome trips! If you want to rent a boat or two for your own trip, read on...
+MITOC's boathouse ([building N52](https://maps.app.goo.gl/TN4WHr7x9p8Lb5uH7)) has equipment for canoeing, whitewater, sea kayaking, and surfing. Get on the [paddle mailing list](https://mailman.mit.edu/mailman/listinfo/paddle) to hear about awesome trips! If you want to rent a boat or two for your own trip, read on...
 
 ### Boathouse Training
-To rent from the boathouse you must be a boathouse keyholder and have deposit checks ([frequent flyer](https://mitoc.mit.edu/rentals#renting-gear)) at the MITOC office. The Boathouse Manager offers boathouse keyholder training monthly during the warmer months, announced on the [paddle listserv](http://mailman.mit.edu/mailman/listinfo/paddle). Keyholders must be MITOC members and must provide one hour of service to the boathouse once a year to maintain active keyholder status. If you became a keyholder last year, you can rent boats up to May before renewing your keyholder training. Boathouse training is not required for official MITOC trips.
+To rent from the boathouse you must be a boathouse keyholder and have deposit checks ([frequent flyer](https://mitoc.mit.edu/rentals#renting-gear)) at the MITOC office. The Boathouse Manager offers boathouse keyholder training monthly during the warmer months, announced on the [paddle listserv](https://mailman.mit.edu/mailman/listinfo/paddle). Keyholders must be MITOC members and must provide one hour of service to the boathouse once a year to maintain active keyholder status. If you became a keyholder last year, you can rent boats up to May before renewing your keyholder training. Boathouse training is not required for official MITOC trips.
 
 **You do not need to be boathouse trained to rent boats stored in the office (surfboards and paddleboards in warmer months).**
 
