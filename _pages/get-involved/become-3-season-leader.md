@@ -8,63 +8,86 @@
       - /images/become-3-season-leader/pic4.jpg
 ---
 
-### Why does MITOC need 3-season hiking leaders?
+<div class="alert alert-info" markdown="1">
+**Want to become a co-leader?** See [how to become a co-leader](#becoming-a-co-leader).
 
-MITOC runs all kinds of official hiking trips during the year outside of winter, at monthly circuses, Acadia, and many more. All these trips rely on safe, experienced hiking leaders. It is important to create a group of approved leaders who can lead 3-season hikes so all trips will go smoothly, safely, and enjoyably for all participants.
+**Full leaders:** submit a recommendation [here](https://docs.google.com/forms/d/e/1FAIpQLSerbe7SweQodUn_1pi122gUsgw5ckvyw3KGEtoC57cPzWGuhw/viewform?usp=sf_link) and learn more about co-leader upgrades [here](#upgrading-to-full-leader).
+</div>
 
-### What are the leader ratings?
+### About the program
 
-*   Co-leader: can co-lead a hike with a leader.
-*   Leader: can lead a hike with a co-leader or leader.
+MITOC runs all kinds of official hiking and hiking-adjacent (trail running, backpacking) trips outside of the winter at monthly circuses, day hikes, Acadia, and more. We rely on leaders to run safe and fun trips that run smoothly.
 
-### How many leaders does each hike need?
+There are two 3-season leader ratings:
 
-Each hike requires one full leader and one co-leader. Hikes of 5 or fewer participants can have just one full leader.
+*   **Co-leader:** can lead official trips only together with a full leader.
+*   **Leader:** can lead trips alone (small groups only) or with co-leaders or other leaders.
 
-### How many people can go on a trip?
+Leading trips comes with some perks:
 
-There is a maximum trip size of 10 within the White Mountain National Forest. Outside the WMNF, MITOC hiking trips are limited to 15 people.
+*   Meet new people!
+*   Early signup for Circuses
+*   Free gear rental from MITOC for official trips led
+*   [Safety course subsidy](/events/courses#subsidies) (e.g., WFA, WFR, WEMT): MITOC helps active leaders pay for safety courses. See [course subsidies](/events/courses#subsidies) for the current amount and how to get reimbursed.
 
-### What are the prerequisites to become a leader?
+For everything you need to know about planning and leading a 3-season hike, see the [3-season leader training slides](/docs/MITOC_3SeasonHiking.pdf).
 
-*   Co-leader: participate in two MITOC hiking events
-*   Leader: upgrade from a co-leader by co-leading two hikes and having a leader submit a recommendation.
+---
 
-Ideally the 2 hikes should be on different weekends. However, please submit an application even if you don’t fulfill all of the requirements. Applications are evaluated on a case by case basis. If you have any questions or are unsure if your application has been reviewed please email [3s-hiking-chair@mit.edu](mailto:3s-hiking-chair@mit.edu)
+### Becoming a co-leader
 
-Most new leaders will start as a co-leader. This provides an opportunity to learn under the guidance of a full leader. If you already have outside institutional leadership experience, you may be granted a full leader rating on a case-by-case basis.
+To become a co-leader:
 
-### How do I become a leader?
-
+*   Go on at least two MITOC hiking events (two hikes in one circus don't count!)
 *   [Submit an application](https://mitoc-trips.mit.edu/hiking/leaders/apply/)
-*   Attend a new leader’s safety seminar, announced on the [main MITOC mailing list](http://mailman.mit.edu/mailman/listinfo/mitoc) and held roughly once a month during 3 season conditions.
+*   Attend a 3-season leader training, announced on the [main MITOC mailing list](http://mailman.mit.edu/mailman/listinfo/mitoc). You can review the [leader training slides](/docs/MITOC_3SeasonHiking.pdf) at any time.
 
 You can do these in any order.
 
-### I am a co-leader. How do I upgrade to leader?
+Most new leaders will start as a co-leader. This provides an opportunity to learn under the guidance of full leaders. If you already have outside institutional leadership experience, you may be granted a full leader rating on a case-by-case basis.
 
-*   Co-lead two hikes.
-*   On one hike, let the full leader know you want to upgrade. Take point of the hike and handle the majority of the logistics and group management. This is to evaluate how you would do as a full leader with a potentially inexperienced co-leader.
+If you have questions or are unsure if your application has been reviewed, please email [3s-hiking-chair@mit.edu](mailto:3s-hiking-chair@mit.edu).
+
+---
+
+### Upgrading to full leader
+
+To upgrade from co-leader to full leader:
+
+*   Co-lead two official MITOC hikes. These must be two separate hikes (two trips at the same circus don't count) with two separate full leaders.
+*   Let the full leaders know _before_ each hike that you're working toward an upgrade. On at least one hike, take point and handle the majority of the logistics and group management. This is to evaluate how you would do as a full leader with a potentially inexperienced co-leader.
 *   [Submit an upgrade request](https://mitoc-trips.mit.edu/hiking/leaders/apply/).
-*    Ask the full leader that you hiked with to submit a reccomendation for you by [filling this form](https://docs.google.com/forms/d/e/1FAIpQLSerbe7SweQodUn_1pi122gUsgw5ckvyw3KGEtoC57cPzWGuhw/viewform?usp=sf_link).
-If all the above are successful, you will be granted an upgrade.
+*   Ask the full leader on each hike to submit a recommendation for you by [filling out this form](https://docs.google.com/forms/d/e/1FAIpQLSerbe7SweQodUn_1pi122gUsgw5ckvyw3KGEtoC57cPzWGuhw/viewform?usp=sf_link).
 
-### What constitutes a 3-season hike?
+Following these steps does not automatically guarantee an upgrade to full leader.
 
-We consider any hike "3-season" if winter conditions are not present, usually roughly April-October, though this varies vastly year to year. During shoulder seasons, the Winter Safety Committee decides whether conditions are 3-season or winter.
+---
 
-Guidelines for leading three season hikes are [here](/docs/MITOC_3SeasonHiking.pdf).
+### FAQ
 
-### What are the leader benefits?
+#### How many leaders and participants can go on a trip?
 
-*   Early signup for Circuses
-*   Free gear rental from MITOC for official trips led
-*   [Safety course subsidy](/events/courses#subsidies) (e.g., WFA, WAFA, WFR, WEMT): $100 for every 2 trips (of any kind) led in the past year, as of October 19, 2026. Request reimbursement after the course, but within the [60-day reimbursement deadline](/about/get-reimbursed).
+For standard backcountry trips:
 
-### Can I lead a hike outside of circuses?
+*   **1 full leader:** up to 4 participants (5 total humans).
+*   **1 full leader + 1 co-leader:** up to 8 participants (10 total humans - you can have more (co)leaders and take fewer participants).
+*   **2 full leaders:** required for "spicy" (S+) trips with more difficult elements, such as long distances, scrambling, off-trail travel, or serious river crossings. These trips also need approval from the [3-Season Safety Committee](mailto:mitoc-3ssc@mit.edu).
 
-Yes! If you are an approved leader, you just need to notify the hiking chair that you want to run an official trip and announce it to [mitoc@mit.edu](mailto:mitoc@mit.edu).
+Trips must also follow any local group size limits, such as those in the White Mountain National Forest.
+
+#### What counts as a 3-season hike?
+
+As a general rule, a hike is "3-season" if there is no snow or ice on the ground. This depends on location and time of year (Boston returns to 3-season conditions before the high country of NH/VT/ME). The Winter Safety Committee announces the official start and end of winter conditions. If you're unsure, check with [mitoc-wsc@mit.edu](mailto:mitoc-wsc@mit.edu) or [mitoc-3ssc@mit.edu](mailto:mitoc-3ssc@mit.edu).
+
+#### I have a winter leader rating. Can I become a 3-season leader?
+
+Yes! If you have a Winter School leader rating, you can apply to be a 3-season leader:
+
+*   **Winter terrain rating of B or higher (B, B coC, or C):** your rating can be converted to a 3-season leader rating. Just [submit an application](https://mitoc-trips.mit.edu/hiking/leaders/apply/).
+*   **Winter co-leader rating (coA, coB, or coC):** you should apply to be a 3-season co-leader and will need to attend a 3-season leader training.
+
+---
 
 ### Questions?
 
-Contact [3s-hiking-chair@mit.edu](mailto:3s-hiking-chair@mit.edu)
+Contact [3s-hiking-chair@mit.edu](mailto:3s-hiking-chair@mit.edu). To report a safety concern, email the 3-Season Safety Committee at [mitoc-3ssc@mit.edu](mailto:mitoc-3ssc@mit.edu).

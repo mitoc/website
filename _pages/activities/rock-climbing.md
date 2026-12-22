@@ -18,7 +18,7 @@
 
 MITOCers have been rock climbing since the 1940s, and put up first ascents of many classic Northeast climbs. MITOC holds numerous climbing trips throughout the year. They include:
 
-*   [Circus](/events/circus) - Held monthly April through October.
+*   [Circus](/events/circus) - Held every 1-2 months, early summer to late fall.
 *   [Acadia](/events/acadia) - Held annually, typically in May.
 
 MITOC also holds numerous climbing events, clinics, and courses, such as:
@@ -28,7 +28,7 @@ MITOC also holds numerous climbing events, clinics, and courses, such as:
 *   [Technical Review Sessions](/events/trs) - week-to-week review sessions to practice skills necessary for climbing
 *   [Mentor/Mentee Program](/activities/rock-climbing/mentor-mentee) - building the climbing community by pairing folks with aligned interests to climb together
 
-If you would like to go on one of the club trips, or be informed of smaller trips organized by individual members, you should join the [climbers mailing list](http://mailman.mit.edu/mailman/listinfo/climbers).
+If you would like to go on one of the club trips, or be informed of smaller trips organized by individual members, you should join the [climbers mailing list](https://mailman.mit.edu/mailman/listinfo/climbers).
 
 ### Disclaimer
 

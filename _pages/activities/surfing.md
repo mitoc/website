@@ -46,9 +46,9 @@ Please see the [boathouse rental information](https://mitoc.mit.edu/rentals/boat
 ### Get Involved Beyond MITOC
 
 * [Surfrider Foundation](https://www.surfrider.org) - dedicated to the protection and enjoyment of the world’s oceans, waves and beaches through a powerful activist network
-* [AmpSurf](http://ampsurf.org) - inspire and rehabilitate people with disabilities and their families through adaptive surfing
-* [Share the Stoke](http://sharethestokefoundation.org/) - support young people globally in having their dreams of surfing come true
-* [Surfers for Autism](http://www.surfersforautism.org) - unlock the potential of people with developmental delays, unite communities through volunteerism
+* [AmpSurf](https://www.ampsurf.org/) - inspire and rehabilitate people with disabilities and their families through adaptive surfing
+* [Share the Stoke](https://sharethestokefoundation.org/) - support young people globally in having their dreams of surfing come true
+* [Surfers for Autism](https://surfersforautism.org/) - unlock the potential of people with developmental delays, unite communities through volunteerism
 
 ### Useful Links:
 

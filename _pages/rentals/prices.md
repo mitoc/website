@@ -18,7 +18,7 @@ Items highlighted in <span style="color: red">red</span> require a safety review
 
 ### Financial aid
 
-If you are an MIT student renting gear for a MITOC trip and this cost is prohibitive to your participation, please email [mitoc-owner@mit.edu](mailto:mitoc-owner@mit.edu) to ask about this fee being waived. If you are a non-MIT student please feel free to email to ask about financial assistance options.
+If you are an MIT student renting gear for a MITOC trip and this cost is prohibitive to your participation, we will gladly waive the rental fee. See our [financial aid page](/about/financial-aid) for details, or email [mitoc-trez@mit.edu](mailto:mitoc-trez@mit.edu). If you are a non-MIT student, please feel free to email to ask about financial assistance options.
 
 
 <div class="row" markdown="1">
@@ -72,7 +72,7 @@ The backcountry touring skis have metal edges and use burlier boots with a wider
 
 {% include ski-price-table.html category = site.data.gear_prices.at_skiing %}
 
-**IMPORTANT:** We approve Alpine Touring and Splitboard equipment rental requests on a weekend-by-weekend basis. You can pick up skis during Thursday or Friday office hours and MUST return them during the next Tuesday office hours. Office hour calendar can be found here. (Longer rentals are rare and on a case-by-case basis.) 
+**IMPORTANT:** We approve Alpine Touring and Splitboard equipment rental requests on a weekend-by-weekend basis. You can pick up skis during Thursday or Friday office hours and MUST return them during the next Tuesday office hours. Office hour calendar can be found [here](/calendar). (Longer rentals are rare and on a case-by-case basis.) 
 
 Please submit the [rental request form](https://forms.gle/7tcaCrP4AtGFbPrz5) on Sunday or Monday before you want to rent. We will grant approvals on Tuesday or Wednesday. You will be approved for specific gear numbers and CANNOT substitute other items for any reason without explicit approval from the ski chairs (desk workers cannot grant this approval).
 

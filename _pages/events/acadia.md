@@ -8,30 +8,29 @@
       - /images/acadia/pic4.jpg
 ---
 
-MITOC holds an annual trip to Acadia National Park on the central coast of Maine, usually on Memorial Day weekend. We stay at a group-site campground in Bass Harbor (with hot showers!). Acadia is on a beautiful island in Maine, 5-6 hours from Boston with hiking, rock climbing, cycling, kayaking, canoeing, swimming, beach bumming, lobster eating, and relaxing. The trips are loosely organized with participants expected to organize among themselves either before or at Acadia. Participants are expected to bring their own food, camping gear, and equipment. (some available to [rent at MITOC](/rentals)).
+MITOC holds an annual trip to [Acadia National Park](https://www.nps.gov/acad/index.htm) on the central coast of Maine over Memorial Day weekend. Acadia is on a beautiful island 5-6 hours from Boston, with coastal cliffs, small mountains, and plenty to do.
 
-Here's [Acadia's official website](https://www.nps.gov/acad/index.htm).
+MITOC organizes signups, rideshares, and a group campsite in Bass Harbor (with hot showers!). **Everything else is self-organized:** participants plan their own activities, either among themselves before the trip or once at Acadia, and bring their own food and camping gear (some available to [rent at MITOC](/rentals)).
 
-### Cost
+<div class="alert alert-info" markdown="1">
 
-Camping is $26/person for the weekend (there are no "daily" rates.) This only covers campground cost, not gear rental, gas, food, etc. Space is limited. You must pay for camping online (credit card) when you sign up for the trip. Signing up and paying is a commitment, there are no refunds.
+**Acadia 2027:** join us Friday, May 28 - Monday, May 31, 2027! See the [2027 trip listing](https://mitoc-trips.mit.edu/trips/3394/) for full details on costs, lottery dates, and more.
 
-### Sea Kayaking
+</div>
 
-Ocean kayaking or nice lake if ocean conditions are too rough. The minimal requirement here is that you must be able to dress for cold ocean water (i.e. in non-cotton and have arms and legs covered), be able to swim, and be modestly physically fit.
+* * *
 
-### Climbing
+### Things to Do
 
-Climbing at Acadia requires some experience: you must be able to competently top rope belay, climb 5.4 minimal, and for some areas, rappeling is required. There is: top rope climbing at ocean side cliffs like Otter Cliff, Hunter's Beach, and Great Head. There is also trad climbing at Precipice or Bubble Mountain.
+Here are popular things MITOCers have done at Acadia. You can find others who want to do the same thing at the pre-trip meeting or at the campsite!
 
-### Other Activities
+*   **Hiking:** lots of trails up small mountains with scenic coastal views
+*   **Biking:** road biking (e.g. the scenic Park Loop Road) and off-road riding on the dirt carriage roads
+*   **Swimming:** at Sand Beach or anywhere, really
+*   **Sea kayaking:** ocean kayaking, or a nice lake if ocean conditions are too rough. You should be able to dress for cold ocean water (non-cotton layers, arms and legs covered), be able to swim, and be reasonably fit.
+*   **Rock climbing:** top-rope climbing at oceanside cliffs like Otter Cliff, Hunter's Beach, and Great Head, and trad climbing at Precipice or Bubble Mountain. Climbing at Acadia requires some experience: you must be able to competently top-rope belay and climb 5.4 at minimum, and some areas require rappelling.
+*   **Relaxing:** easy coastal walks, lying on the beach, and touristy stuff and restaurants in Bar Harbor
 
-*   Hiking - there are lots of hiking trails up to tops of small mountain with very scenic coastal views
-*   Biking - both road (e.g. scenic park loop road) and off-road/mountain biking (dirt carriage roads)
-*   Swimming - at Sand Beach or anywhere really
-*   Relaxing stuff like easy scenic coastal walks and lying on the beach
-*   Touristy stuff and restaurants in Bar Harbor
+### Questions?
 
-### Dinner and Blueberry Pancake Breakfast
-
-We hold an all-contribute/help-cook dinner Saturday evening at the campground. We also hold an all-contribute/help-cook pancake breakfast on Monday morning.
+Contact the [Acadia Chair](/about/board-of-directors).

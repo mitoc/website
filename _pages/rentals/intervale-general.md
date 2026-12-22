@@ -3,7 +3,7 @@
     title: Intervale General Information
 ---
 
-Intervale is a rustic cabin located near North Conway, NH off Rt. 16. It is about a 3 hour drive from Boston, and located in the middle of some of New Hampshire's best hiking and skiing areas.
+Intervale is a rustic cabin located near North Conway, NH off Rt. 16. It is about a 3-3.5 hour drive from Boston, and located in the middle of some of New Hampshire's best hiking and skiing areas.
 
 ### Nearby Area
 
@@ -13,7 +13,7 @@ Intervale is about a 15-minute drive from rock climbing at Cathedral Ledge or Wh
 
 #### The Cabin
 
-Intervale is our newest cabin and is modern and well-insulated. However, it has no electricity or running water, and users will have to bring all their own drinking water with them or use a spring near the cabin. There is a carpeted sleeping loft that will fit about 12 people. We recommend bringing a sleeping pad and sleeping bag. There is plenty of camping space outside. Intervale has a liquid propane gas stove and heater, cooking pans and utensils. There is also a dining table and plates and cutlery for about 10 people.
+Intervale is our newest cabin and is modern and well-insulated. A small solar system powers overhead lights, but there are no outlets and no running water, so bring a headlamp and all of your own drinking water. There is a carpeted sleeping loft that will fit about 12 people. We recommend bringing a sleeping pad and sleeping bag. There is plenty of camping space outside. Intervale has a liquid propane gas stove and heater, cooking pans and utensils. There is also a dining table and plates and cutlery for about 10 people.
 
 The cost for use is $10 per person per night.
 
@@ -25,13 +25,13 @@ It is a somewhat cylindrical single-room structure with a conical roof. Instead 
 
 The Yurt serves as extra sleeping space at Intervale, and a unique alternative to Western-style cabins.
 
-The cost for use is $3.50 per person per night
+The cost for use is $5 per person per night.
 
 #### Camping
 
-There are no designated camp sites on the property, but there is plenty of space for approved groups to camp on the property, in the vicinity of the cabin and fire pit.
+There are no designated camp sites on the property, but there is plenty of space for approved groups to camp on the property, in the vicinity of the cabin and fire pit. Only keyholders (and guests in a keyholder's group) may camp at Intervale.
 
-The cost for camping is $3.50 per person per night
+The cost for camping is $5 per person per night.
 
 #### Other facilities
 

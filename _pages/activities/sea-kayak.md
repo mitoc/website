@@ -10,7 +10,7 @@
 
 Sea kayaking allows one to explore the ocean’s coastline at a quiet pace, see wildlife, and travel to remote beaches. It also offers the excitement of playing in the waves or crossing to nearby islands. New England offers some of the best coastal sea kayaking in the country, and there are also beautiful lakes that can be explored by sea kayak.
 
-The [sea kayak chair](mailto:boathouse-mgr@mit.edu) aims to organize beginner and experienced paddle trips each season as well as teach basic skills. The types of trips depend on member experience. Trips are announced on the [paddle mailing list](http://mailman.mit.edu/mailman/listinfo/paddle).
+The [sea kayak chair](mailto:boathouse-mgr@mit.edu) aims to organize beginner and experienced paddle trips each season as well as teach basic skills. The types of trips depend on member experience. Trips are announced on the [paddle mailing list](https://mailman.mit.edu/mailman/listinfo/paddle).
 
 ### Sea Kayak Rental
 
