@@ -129,7 +129,7 @@ Absolutely not. Gear is not considered returned until it has been secured inside
 
 #### Is there a time limit on rentals?
 
-During the month of January (Winter School), all gear must be returned during Tuesday office hours of the week after it is checked out, no exceptions. The rest of the year, rentals are limited to 10 weeks. Cabin keys, restricted gear, and boats have different rules.
+During the month of January (Winter School), all gear must be returned during Tuesday office hours of the week after it is checked out, no exceptions. The rest of the year, rentals are limited to 10 weeks. Restricted gear and boats have different rules.
 
 If we need gear for club trips, we will announce a gear recall by email. If there is a gear recall, you must return any gear you have checked out.
 

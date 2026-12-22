@@ -52,9 +52,6 @@
 - name: "White-water Trip: $15"
   price: 15
   category: trip
-# - name: "Windsurfing Trip: $15"
-#   price: 15
-#   category: trip
 - name: "WFA (Full Price) -- $185"
   price: 185
   category: trip
@@ -79,18 +76,3 @@
 - name: "WS trip fee: $5"
   price: 5
   category: trip
-# - name: "Yoga - $5"
-#   price: 5
-#   category: trip
-# - name: "Yoga - $10"
-#   price: 10
-#   category: trip
-# - name: "Yoga - $15"
-#   price: 15
-#   category: trip
-# - name: "Yoga - $20"
-#   price: 20
-#   category: trip
-# - name: "Yoga - $25"
-#   price: 25
-#   category: trip
