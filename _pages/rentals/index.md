@@ -21,9 +21,11 @@
 2.  **Make sure your [liability waiver](/join) is up to date.** To rent gear or go on official MITOC trips, you must electronically sign a liability waiver, which is valid for one year.
 3.  **Get approval if renting restricted gear.**
 
-    Certain climbing and watersports items require a safety review and approval before you can rent them. These items are highlighted red in the [price list](/rentals/prices).
+    Certain climbing, watersports, and backcountry skiing items require a safety review and approval before you can rent them. These items are highlighted red in the [price list](/rentals/prices).
 
     You can get approval by emailing the address listed next to the gear 24 hours ahead of time. Be sure to include exactly what restricted gear you want to check out, what dates you'll have it, how and where it will be used, and your level of experience with the activity.
+
+    For AT skis, AT boots, and splitboards, request approval at [mitocski.com](https://mitocski.com/) instead.
 
 
 ### Renting Gear
@@ -147,7 +149,7 @@ No. MITOC is open to all.
 
 #### Do you rent downhill/alpine ski gear?
 
-No. We have cross-country, touring, telemark, and AT ski equipment, but not resort alpine skis. Please note that each MITOC member may only check out one pair of backcountry touring skis and one pair of touring boots.
+No. We have cross-country, touring, telemark, and AT ski equipment, but not resort alpine skis. AT skis and splitboards require approval, which you can request at [mitocski.com](https://mitocski.com/). Please note that each MITOC member may only check out one pair of backcountry touring skis and one pair of touring boots.
 
 </div>
 
