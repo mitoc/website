@@ -14,7 +14,7 @@ Security deposits vary by individual item. The deposit amounts below are average
 
 ### Restricted Gear
 
-Items highlighted in <span style="color: red">red</span> require a safety review and approval before you can rent them. You can get approval by emailing [mitoc-approval@mit.edu](mailto:mitoc-approval@mit.edu) 24 hours ahead of time (**EXCEPT** for AT skis, AT boots, and splitboards, which you request at [mitocski.com](https://mitocski.com/); see below). Be sure to include exactly what restricted gear you want to check out, what dates you'll have it, how and where it will be used, and your level of experience with the activity.
+Items highlighted in <span style="color: red">red</span> require a safety review and approval before you can rent them. You can get approval by emailing [mitoc-approval@mit.edu](mailto:mitoc-approval@mit.edu) 24 hours ahead of time (**EXCEPT** for AT skis, AT boots, and splitboards, which you request at [ski.mitoc.org](https://ski.mitoc.org/); see below). Be sure to include exactly what restricted gear you want to check out, what dates you'll have it, how and where it will be used, and your level of experience with the activity.
 
 ### Financial aid
 
@@ -72,7 +72,7 @@ The backcountry touring skis have metal edges and use burlier boots with a wider
 
 {% include ski-price-table.html category = site.data.gear_prices.at_skiing %}
 
-**AT skis, AT boots, and splitboards:** Request approval at [mitocski.com](https://mitocski.com/) and allow 24 hours for approval. This gear is generally rented weekend to weekend: pick it up during Thursday or Friday [office hours](/calendar) and return it the following Tuesday. See [skiing](/activities/skiing) for rules.
+**AT skis, AT boots, and splitboards:** Request approval at [ski.mitoc.org](https://ski.mitoc.org/) and allow 24 hours for approval. This gear is generally rented weekend to weekend: pick it up during Thursday or Friday [office hours](/calendar) and return it the following Tuesday. See [skiing](/activities/skiing) for rules.
 
 AT boots sizes (Mondo):
 : All half sizes from Mondo 22.5 (US women’s 5.5 / Euro 35.5) to Mondo 30.5 (US women’s 13.5 / Euro 46)

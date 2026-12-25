@@ -25,7 +25,7 @@
 
     You can get approval by emailing the address listed next to the gear 24 hours ahead of time. Be sure to include exactly what restricted gear you want to check out, what dates you'll have it, how and where it will be used, and your level of experience with the activity.
 
-    For AT skis, AT boots, and splitboards, request approval at [mitocski.com](https://mitocski.com/) instead.
+    For AT skis, AT boots, and splitboards, request approval at [ski.mitoc.org](https://ski.mitoc.org/) instead.
 
 
 ### Renting Gear
@@ -149,7 +149,7 @@ No. MITOC is open to all.
 
 #### Do you rent downhill/alpine ski gear?
 
-No. We have cross-country, touring, telemark, and AT ski equipment, but not resort alpine skis. AT skis and splitboards require approval, which you can request at [mitocski.com](https://mitocski.com/). Please note that each MITOC member may only check out one pair of backcountry touring skis and one pair of touring boots.
+No. We have cross-country, touring, telemark, and AT ski equipment, but not resort alpine skis. AT skis and splitboards require approval, which you can request at [ski.mitoc.org](https://ski.mitoc.org/). Please note that each MITOC member may only check out one pair of backcountry touring skis and one pair of touring boots.
 
 </div>
 

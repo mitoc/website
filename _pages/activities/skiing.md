@@ -23,7 +23,7 @@ You need an active membership and two checks on file (see [rentals](/rentals)). 
 
 ### Renting AT Skis and Splitboards
 
-- Get approval to rent AT gear by submitting a request at [mitocski.com](https://mitocski.com/). Please allow 24 hours for rental requests to be approved.
+- Get approval to rent AT gear by submitting a request at [ski.mitoc.org](https://ski.mitoc.org/). Please allow 24 hours for rental requests to be approved.
 - AT skis, boots, and splitboards are generally rented on a weekend-to-weekend basis. Pick your gear up during office hours on Thursday or Friday and return it the following Tuesday.
 - Use our gear in the backcountry only. At resorts, you may only skin uphill. You may not use our gear for lift-powered skiing.
 - You may not use MITOC ski gear in avalanche terrain (e.g., Tuckerman Ravine).
