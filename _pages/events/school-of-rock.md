@@ -29,9 +29,9 @@ Article about School of Rock Fall 2021: [https://news.mit.edu/2021/climbing-new-
 
 ## Application
 
-- 2026 applications are now live [**here**](https://forms.gle/NbYuF34vDprdYDEw8)!
+- 2026 applications are now closed.
 - We will give preference to **MIT students**, those that can **commit to all (or most) weekends and TRSs** (this is important as the skills build on each other), and our desire to create a diverse climbing community and climbing leader pipeline within MITOC.
-- Unfortunately, we cannot accept everyone that applies. We do our very best to accommodate as many folks as possible, but we typically receive 4-5x the number of applications as we have spots.
+- Unfortunately, we cannot accept everyone that applies. We do our very best to accommodate as many folks as possible, but we typically receive 2-3x the number of applications as we have spots.
 - If you are accepted, you will need to have an active MITOC membership and to sign the MITOC trips waiver.
 
 ### Important dates:
@@ -103,7 +103,7 @@ In short, we encourage applications from folks of all levels of experience! We�
   <strong>What if I don’t have enough experience or just want to try rock climbing outside for the first time?</strong>
 </summary>
 
-Come to a [Circus](/events/circus)! A circus is a weekend of hiking and climbing trips in New Hampshire. It’s a great way to meet fellow outdoorsy folks and check out the White Mountains of New Hampshire. We typically run these once a month, May through October. They will be announced on the main MITOC [mailing lists](/mailing-lists) at least two weeks in advance.
+Come to a [Circus](/events/circus)! A circus is a weekend of hiking and climbing trips in New Hampshire. It’s a great way to meet fellow outdoorsy folks and check out the White Mountains of New Hampshire. We typically run these every 1-2 months, early summer to late fall. They will be announced on the main MITOC [mailing lists](/mailing-lists) at least two weeks in advance.
 
 You can also keep an eye out for ad hoc climbing gym nights or outdoor trips run by climbing leaders on [mitoc-trips.mit.edu](https://mitoc-trips.mit.edu), also usually announced on the mailing lists.
 

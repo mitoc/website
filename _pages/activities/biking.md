@@ -8,22 +8,32 @@
       - /images/biking/pic4.jpg
 ---
 
-To receive announcements by email, and to keep up with everything mountain biking, subscribe to the [mitoc-bike](http://mailman.mit.edu/mailman/listinfo/mitoc-bike) mailing list.
+New England is full of great singletrack, from rocky, rooty loops just outside Boston to trail networks built for a full day of riding. Whether you're new to mountain biking or have been riding for years, MITOC is a great way to get out on the trails.
 
-### Mid-Week Rides
+### Mountain biking trips
 
-There are weekly rides to the [Middlesex Fells](http://www.fellsbiker.com) from late Spring through early Winter. There are usually two rides per week and all levels of experience are welcome!
+MITOC runs sporadic mountain biking day trips, mostly in the spring, summer, and fall. Trips are posted on the [trips page](https://mitoc-trips.mit.edu/trips/) and announced on the [mitoc mailing list](/mailing-lists) and the [mitoc-bike](https://mailman.mit.edu/mailman/listinfo/mitoc-bike) mailing list.
 
-Note that these rides are cancelled if the ground is too wet, because the trails at the Fells are so heavily used that erosion is a significant problem. Cancellations will be posted to the list, so be sure to check your email just before the ride if the weather is suspect!
+The mitoc-bike list is also a great place to find other folks to ride with!
 
-### Weekend Rides
+Are you an experienced rider **interested in helping lead trips?** Email the [biking chair](mailto:mtnbike-chair@mit.edu).
 
-There should be a mountain biking trip happening pretty much every weekend when there isn't snow on the ground!
+### Bike rentals
 
-Throught the Spring and Summer weekend rides are held at a variety of locations in New England. Favorites include Bear Brook, NH or the Kingdom Trails, VT. These rides are at a leisurely pace and suitable for everyone.
+MITOC has mountain bikes and fat bikes available for members to rent, along with helmets, bike racks, and repair kits. See the [Gear Rentals](/rentals) page for how to rent gear and the [Rental Price List](/rentals/prices) for prices and deposits.
 
-The Eastern Collegiate Cycling Conference (ECCC) mountain biking racing season starts on the second weekend in September. From then on there's racing every weekend through the end of October. Racing is great fun, and quite a different experience from regular biking. Plus there's competition for almost any level of experience. I intend to race almost every weekend and I encourage you to give come along and give it a try.
+Please return bikes clean, and let the [biking chair](mailto:mtnbike-chair@mit.edu) know about any damage or mechanical problems so we can keep our fleet in good shape.
+
+### Where to ride
+
+A few local favorites to check out:
+
+* **[Middlesex Fells](https://www.mass.gov/locations/middlesex-fells-reservation)** (Stoneham/Medford, MA): technical riding close to campus. The trails are heavily used, so please stay off them when they're wet or muddy to avoid erosion.
+* **[Bear Brook State Park](https://www.nhstateparks.org/find-parks-trails/bear-brook-state-park/)** (Allenstown, NH): a large trail network with something for every ability level.
+* **[Kingdom Trails](https://www.kingdomtrails.org/)** (East Burke, VT): one of the best-known trail networks in the Northeast, with miles of flowy, well-maintained singletrack.
+
+If you're interested in racing, check out [MIT Cycling](https://cycling.mit.edu) and the [Eastern Collegiate Cycling Conference](https://www.eccc-cycling.com/), which runs a collegiate mountain bike race season each fall.
 
 ### Questions?
 
-Contact [mtnbike-chair@mit.edu](mailto:mtnbike-chair@mit.edu).
+Contact the [biking chair](mailto:mtnbike-chair@mit.edu).

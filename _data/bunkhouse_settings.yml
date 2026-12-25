@@ -8,6 +8,7 @@ donate_page: &donate_page /camelot/donate
 # in its front matter; "/" is the homepage.
 main_site_banner_pages:
   - /
+  - /donate
   - /pay
   - /rentals/cabins
   - /rentals/camelot

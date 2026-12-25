@@ -10,7 +10,7 @@
 
 Canoes are great for exploring the lakes and rivers of New England. You can start by exploring the river right in front of campus--the Charles (the upper section is actually quite pretty!) and work your way up to a multi-day canoe trip in Maine. When canoe camping, you can carry everything you want! Whitewater canoes are also suitable for paddling in rougher rivers with rapids.
 
-MITOC runs a few organized canoe trips every year. They are usually announced along with other boating info on the [paddle mailing list](http://mailman.mit.edu/mailman/listinfo/paddle). (The hardest part of organizing these trips is transporting the canoes, so we’re always looking for people with cars with roof racks to join trips!)
+MITOC runs a few organized canoe trips every year. They are usually announced along with other boating info on the [paddle mailing list](https://mailman.mit.edu/mailman/listinfo/paddle). (The hardest part of organizing these trips is transporting the canoes, so we’re always looking for people with cars with roof racks to join trips!)
 
 ### Canoe Rental
 

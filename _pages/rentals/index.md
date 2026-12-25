@@ -37,7 +37,7 @@
 
     Deposit checks are mandatory and must be _personal checks_. NO EXCEPTIONS UNDER ANY CIRCUMSTANCES. We will not accept money orders, cashier's checks, cash, credit cards, IDs, valuables, or anything else as collateral for rentals. Do not try to pressure deskworkers to bend this rule.
 
-2.  **Come by the [MITOC office (Student center, 4th floor, room 461)](https://whereis.mit.edu/?go=W20) during office hours.** Office hours can be found on our [calendar](/calendar) and are usually Tuesday and Thursday evenings and ocasionally Friday afternoons. Check the calendar to make sure a volunteer desk worker has signed up before coming in to the office. An event titled "Office Hours" without names appended to it means that nobody has signed up for that shift yet (note that shifts are usually staffed a few days beforehand, it's perfectly normal for future shifts to not have a name alongside them).
+2.  **Come by the [MITOC office (Student center, 4th floor, room 461)](https://whereis.mit.edu/?go=W20) during office hours.** Office hours can be found on our [calendar](/calendar) and are usually Tuesday and Thursday evenings and occasionally Friday afternoons. Check the calendar to make sure a volunteer desk worker has signed up before coming in to the office. An event titled "Office Hours" without names appended to it means that nobody has signed up for that shift yet (note that shifts are usually staffed a few days beforehand, it's perfectly normal for future shifts to not have a name alongside them).
 3.  **Go outside and have fun! Yay!**
 
 ### Returning Gear
@@ -131,7 +131,7 @@ Absolutely not. Gear is not considered returned until it has been secured inside
 
 #### Is there a time limit on rentals?
 
-During the month of January (Winter School), all gear must be returned by Wednesday of the next week after it is checked out. The rest of the year, rentals are limited to 10 weeks. Cabin keys, restricted gear, and boats have different rules.
+During the month of January (Winter School), all gear must be returned during Tuesday office hours of the week after it is checked out, no exceptions. The rest of the year, rentals are limited to 10 weeks. Restricted gear and boats have different rules.
 
 If we need gear for club trips, we will announce a gear recall by email. If there is a gear recall, you must return any gear you have checked out.
 
@@ -147,6 +147,14 @@ No. MITOC is open to all.
 
 <div class="well" markdown="1">
 
+#### Can I get help paying for rentals?
+
+Yes. MITOC offers no-questions-asked [financial aid](/about/financial-aid) for MIT students, including waived rental fees for official MITOC trips. Just let the desk worker know you'd like the fee waived, or email [mitoc-trez@mit.edu](mailto:mitoc-trez@mit.edu) with questions.
+
+</div>
+
+<div class="well" markdown="1">
+
 #### Do you rent downhill/alpine ski gear?
 
 No. We have cross-country, touring, telemark, and AT ski equipment, but not resort alpine skis. AT skis and splitboards require approval, which you can request at [ski.mitoc.org](https://ski.mitoc.org/). Please note that each MITOC member may only check out one pair of backcountry touring skis and one pair of touring boots.
@@ -157,7 +165,7 @@ No. We have cross-country, touring, telemark, and AT ski equipment, but not reso
 
 #### Are you making a profit off this?
 
-No. MITOC is a student-run organization. Our trip leaders, desk works, and members of the Board of Directors (BOD) are all volunteers. Our rental prices are designed to break even on the purchase cost over the lifetime of the equipment.
+No. MITOC is a student-run organization. Our trip leaders, desk workers, and members of the Board of Directors (BOD) are all volunteers. Our rental prices are designed to break even on the purchase cost over the lifetime of the equipment.
 
 </div>
 

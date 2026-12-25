@@ -12,15 +12,21 @@ A circus is a weekend of hiking and climbing trips in New Hampshire. It's a grea
 
 ### How do circuses work?
 
-Anywhere from 30 - 70 participants carpool up to MITOC's Camelot cabin in Groton, New Hampshire on Friday night. Once everyone gets to the cabin, we plan hiking and climbing trips for Saturday. On Saturday we split into smaller groups going to different destinations in the White Mountains. After their trips on Saturday, everyone returns to the cabin, and we'll cook dinner, roast marshmallows, and plan trips for Sunday.
+Anywhere from 30 - 70 participants carpool to MITOC's [Camelot](/rentals/camelot) cabin near Plymouth, New Hampshire on Friday night. On Saturday we split into smaller groups for hiking, scrambling, rock climbing, trail running, swimming, and more. After trips on Saturday, everyone returns to the cabin, and we'll share dinner, roast marshmallows, and plan trips for Sunday. We sort people into trips once we're there, which is part of why it's called a circus!
 
 ### When are circuses held?
 
-Circii are held every 1-2 months beginning in early summer and running though late fall. They will be announced on the main MITOC [mailing lists](/mailing-lists) at least two weeks in advance. Signups usually close the Monday before the circus. There will be a pre-trip meeting the Wednesday before the circus. For more specifics, see the announcement email and trip signup page.
+Circuses are held every 1-2 months beginning in early summer and running through late fall. They are announced on the main MITOC [mailing lists](/mailing-lists) and posted on the [trips site](https://mitoc-trips.mit.edu/trips/) several weeks in advance.
+
+1.  **Sign up for the lottery** on the trips site. Signups usually close about two weeks before the circus, and we'll email everyone who makes it onto the trip.
+2.  **Attend the mandatory pre-trip meeting**, usually held over Zoom a few days after the lottery runs.
+3.  **Drive up Friday evening**, and go on trips Saturday and Sunday.
+
+For specifics, see the announcement email and trip signup page.
 
 ### Who can come on a circus?
 
-All levels of hiker and climber are welcome. There will be trips ranging from beginner to difficult. Circuses are the first MITOC trip for many.
+All levels are welcome, and circuses are the first MITOC trip for many. Trips range from easy to hard (15+ miles), but you should be able to do a 5-mile day hike on varied terrain two days in a row, be happy to sleep in the cabin or a tent, and be happy to help out with cabin chores.
 
 ### Climbing at Circus
 
@@ -35,10 +41,14 @@ We unfortunately don't have the resources to take everyone who wants to try rock
 
 ### Costs
 
-The fee for the trip is $20 for current students and $40 for all others. This covers all gear rentals (sleeping bags, pads, tents, etc.), breakfast Saturday and Sunday, dinner on Saturday, cabin usage, and White Mountains permits. You must also be a current MITOC member (you can pay membership dues [here](/join)) and plan on reimbursing your driver for your share of gas costs (budget $40-60 for this). 
+*   **Trip fee:** $15 for students and trip leaders, $30 for everyone else. This covers cabin use, Saturday dinner, and Saturday and Sunday breakfast. Pack your own lunches for both days.
+*   **Gear rental:** capped at $10 for the weekend if you [rent gear from MITOC](/rentals/prices), such as tents, sleeping bags, pads, backpacks, etc.
+*   **Driving:** plan on reimbursing your driver for your share of fuel and maintenance (budget $40-70).
 
-Please do not let cost be a reason not to attend. MITOC is committed to helping promote access to the outdoors and has the ability to waive trip and/or membership fees. Contact the Circus chairs if you would like to request a fee waiver.
+You must also be a current MITOC member with a signed waiver ([join here](/join)). A detailed packing list is emailed to participants before the trip.
+
+Please do not let cost be a reason not to attend. MITOC offers no-questions-asked [financial aid](/about/financial-aid) for MIT students, including trip fee and membership waivers. Email [mitoc-trez@mit.edu](mailto:mitoc-trez@mit.edu) to request financial aid.
 
 ### Questions?
 
-Contact [circus-chair@mit.edu](mailto:circus-chair@mit.edu).
+For questions about a circus, contact the circus chairs at [circus-chair@mit.edu](mailto:circus-chair@mit.edu). For financial aid, contact [mitoc-trez@mit.edu](mailto:mitoc-trez@mit.edu).

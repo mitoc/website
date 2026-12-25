@@ -10,7 +10,7 @@
 
 ### What is the MITOC Paddling Leader Program?
 
-The goal of the MITOC Paddling Leader Program is to provide the proper training and resources to outstanding and dedicated members interested in leading or co-leading paddling trips with MITOC. Each paddlesport (sea kayaking, white water kayaking, canoeing, ect) offers a unique leadership development program with specific requirements. Prospective leaders will work directly with the chair of their respective paddlesport to further develop and demonstrate their on-the-water leadership skills. Those who complete the program will be designated as a paddling leader and will be welcome to lead / co-lead MITOC paddling trips and enjoy leader benefits.
+The goal of the MITOC Paddling Leader Program is to provide the proper training and resources to outstanding and dedicated members interested in leading or co-leading paddling trips with MITOC. Each paddlesport (sea kayaking, white water kayaking, canoeing, etc.) offers a unique leadership development program with specific requirements. Prospective leaders will work directly with the chair of their respective paddlesport to further develop and demonstrate their on-the-water leadership skills. Those who complete the program will be designated as a paddling leader and will be welcome to lead / co-lead MITOC paddling trips and enjoy leader benefits.
 
 ### What is expected of a MITOC Paddling Leader?
 

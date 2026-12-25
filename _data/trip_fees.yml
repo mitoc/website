@@ -34,11 +34,11 @@
 - name: "Intervale exclusive rental: $250"
   price: 250
   category: cabin
-- name: "Kayak rolling pool instruction, 1 week: $9"
-  price: 9
+- name: "Kayak rolling pool instruction, 1 session: $15"
+  price: 15
   category: trip
-- name: "Kayak rolling pool instruction, 3 weeks: $27"
-  price: 27
+- name: "Kayak rolling pool instruction, 3 sessions: $33"
+  price: 33
   category: trip
 - name: "Kayak nose clips: $10"
   price: 10
@@ -50,9 +50,6 @@
   price: 20
   category: trip
 - name: "White-water Trip: $15"
-  price: 15
-  category: trip
-- name: "Windsurfing Trip: $15"
   price: 15
   category: trip
 - name: "WFA (Full Price) -- $185"
@@ -78,19 +75,4 @@
   category: trip
 - name: "WS trip fee: $5"
   price: 5
-  category: trip
-- name: "Yoga - $5"
-  price: 5
-  category: trip
-- name: "Yoga - $10"
-  price: 10
-  category: trip
-- name: "Yoga - $15"
-  price: 15
-  category: trip
-- name: "Yoga - $20"
-  price: 20
-  category: trip
-- name: "Yoga - $25"
-  price: 25
   category: trip
